@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency/build folders if upgraded later
+node_modules/
+dist/
+build/
+.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
